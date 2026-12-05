@@ -1,9 +1,9 @@
 {
- "key": "78ce0682",
+ "key": "e3e6f162",
  "stars": 17,
  "contributions": 497,
  "repos": 10,
- "followers": 7,
+ "followers": 8,
  "languages": [
   [
    "C#",
@@ -141,7 +141,7 @@
    "url": "https://github.com/OctoCore-Dev/obxodka",
    "text": "obxodka: Защищенная VPN-система нового поколения от OctoCore.",
    "fork": false,
-   "stars": 3,
+   "stars": 4,
    "language": "C#",
    "topics": [
     "csharp",
