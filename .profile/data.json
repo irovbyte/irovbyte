@@ -1,5 +1,5 @@
 {
- "key": "194920fa",
+ "key": "65469ea1",
  "stars": 17,
  "contributions": 511,
  "repos": 10,
@@ -112,15 +112,19 @@
    {
     "c": 0,
     "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 0,
   "longest": 8
  },
  "pins": [
