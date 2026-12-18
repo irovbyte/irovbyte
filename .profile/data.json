@@ -1,5 +1,5 @@
 {
- "key": "ca414a17",
+ "key": "cd6174f6",
  "stars": 17,
  "contributions": 514,
  "repos": 10,
@@ -117,9 +117,13 @@
    {
     "c": 0,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
