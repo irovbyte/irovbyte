@@ -1,5 +1,5 @@
 {
- "key": "fac060f2",
+ "key": "fde08bd1",
  "stars": 17,
  "contributions": 526,
  "repos": 11,
@@ -102,9 +102,13 @@
    {
     "c": 0,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
